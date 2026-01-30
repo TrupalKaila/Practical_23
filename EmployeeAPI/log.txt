@@ -1,0 +1,4 @@
+30-01-2026 16:05:39: [Factory] Employee Amit Patel (Dept: IT) => Rs. 4800
+30-01-2026 16:06:35: [AbstractFactory] Employee Amit Patel (Dept: IT) => Rs. 4800
+30-01-2026 16:08:38: Fetched employee with ID 1
+30-01-2026 16:08:44: Fetched all employees
